@@ -1,0 +1,6 @@
+{
+  "name": "Abdul's Biryani",
+  "description": "An interactive, fully responsive website for Abdul's Biryani restaurant featuring an interactive menu, custom biryani builder, table reservations, and real-time order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
